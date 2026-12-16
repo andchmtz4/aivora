@@ -51,8 +51,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onBookConsultation }) 
             </h1>
 
             <p className="mt-7 max-w-[50ch] text-base leading-[1.75] text-[#AAB9C1] sm:text-[1.1rem]">
-              Aivora designs practical AI systems that help businesses respond faster, serve
-              customers better, and remove repetitive work. Every system is built for clarity,
+              Aivora designs practical AI systems for plumbing companies, helping teams
+              respond faster to emergency inquiries, capture more leads, serve customers
+              better, and remove repetitive work. Every system is built for clarity,
               reliability, and human oversight.
             </p>
 
