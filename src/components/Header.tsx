@@ -51,7 +51,7 @@ export const Header: React.FC<HeaderProps> = ({ onBookConsultation }) => {
         {/* Zone 2: Minimal navigation links */}
         <nav
           aria-label="Primary"
-          className="hidden md:flex items-center gap-8 text-sm font-medium text-[#526777]"
+          className="hidden md:flex items-center gap-5 lg:gap-8 text-sm font-medium text-[#526777]"
         >
           {NAV_ITEMS.map((item) => (
             <a
