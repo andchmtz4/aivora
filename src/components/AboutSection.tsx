@@ -41,15 +41,14 @@ export const AboutSection: React.FC = () => {
 
           <div className="flex flex-col gap-6 lg:col-span-7">
             <p className="text-lg leading-[1.7] text-[#101820] sm:text-[1.15rem]">
-              Aivora builds intelligent AI agents for businesses that value speed, precision,
-              and composure. Rather than chasing hype or bolting on disconnected tools, we
-              design unified systems that remove repetitive friction across customer support,
-              sales, voice, and operations.
+              Aivora builds intelligent AI agents for plumbing companies that value speed,
+              precision, and composure. Urgent customer inquiries are answered promptly and
+              captured clearly, so potential jobs are never missed while your team is on a job.
             </p>
             <p className="text-base leading-[1.75] text-[#526777]">
               Technology works best when it operates quietly in the background. It answers
-              routine requests promptly, organizes pipeline context, and escalates nuanced
-              decisions to the people who know your customers best.
+              routine requests, records lead details, and routes the important matters to your
+              team, so plumbers can stay focused on the work in front of them.
             </p>
           </div>
         </div>
