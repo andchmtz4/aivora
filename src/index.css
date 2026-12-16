@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-graphite: #101820;
+  --color-steel: #526777;
+  --color-silver: #AAB9C1;
+  --color-ivory: #F4F1EB;
+}
+
+@layer base {
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F4F1EB;
+    color: #101820;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+.aivora-transition {
+  transition-property: transform, opacity, color, background-color, border-color, box-shadow;
+  transition-duration: 200ms;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes orbitSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.aivora-orbit-slow {
+  animation: orbitSpinSlow 56s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aivora-transition {
+    transition-duration: 0ms;
+  }
+  .aivora-orbit-slow {
+    animation: none;
+  }
+}
