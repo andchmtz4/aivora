@@ -8,6 +8,7 @@ import { AboutSection } from './components/AboutSection';
 import { ChatWidget } from './components/ChatWidget';
 import { ContactSection } from './components/ContactSection';
 import { CtaBannerSection } from './components/CtaBannerSection';
+import { EmergencyPlumbersSection } from './components/EmergencyPlumbersSection';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { HeroSection } from './components/HeroSection';
@@ -41,6 +42,7 @@ export default function App() {
         <HeroSection onBookConsultation={scrollToContact} />
         <AboutSection />
         <LostRevenueCalculator onBookConsultation={scrollToContact} />
+        <EmergencyPlumbersSection />
         <SolutionsSection onSelectSolution={handleSelectSolution} />
         <HowItWorksSection />
         <WhyAivoraSection />
