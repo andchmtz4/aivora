@@ -11,8 +11,8 @@ export const AivoraLogo: React.FC<AivoraLogoProps> = ({
 }) => {
   const isFooter = variant === 'footer';
   const src = isFooter
-    ? '/assets/aivora-logo-footer.png'
-    : '/assets/aivora-logo-nav.png';
+    ? '/assets/avorine-logo-footer.png'
+    : '/assets/avorine-logo-nav.png';
   const sizeClasses = isFooter
     ? 'h-16 sm:h-[68px] w-auto'
     : 'h-12 sm:h-14 w-auto';

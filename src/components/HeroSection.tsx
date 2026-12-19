@@ -51,7 +51,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onBookConsultation }) 
             </h1>
 
             <p className="mt-7 max-w-[50ch] text-base leading-[1.75] text-[#AAB9C1] sm:text-[1.1rem]">
-              Aivora designs practical AI systems for plumbing companies, helping teams
+              Avorine designs practical AI systems for plumbing companies, helping teams
               respond faster to emergency inquiries, capture more leads, serve customers
               better, and remove repetitive work. Every system is built for clarity,
               reliability, and human oversight.
@@ -95,7 +95,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onBookConsultation }) 
             </div>
           </div>
 
-          {/* Right Centered Metallic Aivora A Mark with Fine Orbiting Rings & Silver Spheres */}
+          {/* Right Centered Metallic Avorine A Mark with Fine Orbiting Rings & Silver Spheres */}
           <div className="lg:col-span-6">
             <div className="relative mx-auto flex aspect-[4/3] w-full max-w-[580px] items-center justify-center overflow-hidden rounded-sm border border-[#526777]/45 bg-[#101820] shadow-[0_24px_60px_-20px_rgba(0,0,0,0.65)] lg:max-w-none">
               {/* Subtle centered radial highlight behind the metallic A mark */}
@@ -184,11 +184,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onBookConsultation }) 
                 </g>
               </svg>
 
-              {/* Centered light metallic/silver A mark cropped directly from the final Aivora logo */}
+              {/* Centered light metallic/silver A mark cropped directly from the final Avorine logo */}
               {!imageError ? (
                 <img
                   src="/assets/aivora-mark-hero.png"
-                  alt="Light metallic silver Aivora A emblem centered within fine orbiting silver rings and spheres on a deep graphite background"
+                  alt="Light metallic silver Avorine A emblem centered within fine orbiting silver rings and spheres on a deep graphite background"
                   width={351}
                   height={266}
                   decoding="async"

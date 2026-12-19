@@ -15,7 +15,7 @@ export const Footer: React.FC = () => {
           <div>
             <a
               href="#home"
-              aria-label="Aivora home"
+              aria-label="Avorine home"
               className="inline-block rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#AAB9C1]"
             >
               <AivoraLogo variant="footer" />
@@ -52,7 +52,7 @@ export const Footer: React.FC = () => {
 
         <div className="mt-12 border-t border-[#526777]/30 pt-6">
           <p className="text-xs text-[#AAB9C1]/85">
-            © {new Date().getFullYear()} Aivora. All rights reserved.
+            © {new Date().getFullYear()} Avorine. All rights reserved.
           </p>
         </div>
       </div>

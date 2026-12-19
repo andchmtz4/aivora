@@ -2,7 +2,7 @@ import React, { useEffect, useId, useRef, useState } from 'react';
 import { MessageSquare, Phone, Send, X } from 'lucide-react';
 import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF } from '../data/aivoraContent';
 
-const DEFAULT_SMS_BODY = "Hi Aivora, I'd like to learn more about your AI agents.";
+const DEFAULT_SMS_BODY = "Hi Avorine, I'd like to learn more about your AI agents.";
 const SMS_BASE = 'sms:+13682689912?&body=';
 
 export const ChatWidget: React.FC = () => {
@@ -61,7 +61,7 @@ export const ChatWidget: React.FC = () => {
           <div className="flex items-center justify-between gap-4 bg-[#101820] px-5 py-4 text-[#F4F1EB]">
             <div>
               <h2 id={titleId} className="font-display text-sm font-semibold tracking-[-0.01em]">
-                Chat 24/7 · Aivora
+                Chat 24/7 · Avorine
               </h2>
               <p className="mt-0.5 text-xs text-[#AAB9C1]">
                 Text or call our team anytime
@@ -82,7 +82,7 @@ export const ChatWidget: React.FC = () => {
           <div className="overflow-y-auto p-5 space-y-4">
             <div className="rounded-sm border border-[#AAB9C1]/50 bg-white p-4">
               <p className="text-sm leading-[1.6] text-[#101820]">
-                Hello, and welcome to Aivora. Write a short note below and continue in your
+                Hello, and welcome to Avorine. Write a short note below and continue in your
                 device&apos;s messaging app, or call us directly.
               </p>
             </div>

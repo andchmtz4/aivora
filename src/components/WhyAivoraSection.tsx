@@ -6,7 +6,7 @@ export const WhyAivoraSection: React.FC = () => {
 
   return (
     <section
-      aria-labelledby="why-aivora-heading"
+      aria-labelledby="why-avorine-heading"
       className="border-t border-[#AAB9C1]/35 bg-[#F4F1EB] py-24 sm:py-32"
     >
       <div className="mx-auto max-w-[1240px] px-6 lg:px-10">
@@ -14,10 +14,10 @@ export const WhyAivoraSection: React.FC = () => {
           <div className="flex flex-col justify-between gap-10 lg:col-span-5">
             <div>
               <p className="text-xs font-semibold tracking-[0.08em] text-[#526777]">
-                Why Aivora
+                Why Avorine
               </p>
               <h2
-                id="why-aivora-heading"
+                id="why-avorine-heading"
                 className="mt-4 font-display text-[clamp(1.9rem,3.3vw,2.75rem)] font-semibold leading-[1.12] tracking-[-0.03em] text-[#101820] text-balance"
               >
                 Engineered for reliability, efficiency, and lasting trust.

@@ -1,5 +1,5 @@
 {
-  "name": "Aivora",
+  "name": "Avorine",
   "description": "An AI automation agency designing practical AI systems that help businesses respond faster, serve customers better, and remove repetitive work.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

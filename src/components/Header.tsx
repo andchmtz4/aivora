@@ -39,10 +39,10 @@ export const Header: React.FC<HeaderProps> = ({ onBookConsultation }) => {
       </a>
 
       <div className="mx-auto flex h-[84px] max-w-[1240px] items-center justify-between gap-8 px-6 lg:px-10">
-        {/* Zone 1: Final Aivora logo */}
+        {/* Zone 1: Final Avorine logo */}
         <a
           href="#home"
-          aria-label="Aivora home"
+          aria-label="Avorine home"
           className="rounded-sm py-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#526777]"
         >
           <AivoraLogo variant="nav" />
