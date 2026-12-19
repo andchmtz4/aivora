@@ -12,7 +12,7 @@ export const CtaBannerSection: React.FC<CtaBannerSectionProps> = ({ onBookConsul
       aria-labelledby="cta-heading"
       className="relative overflow-hidden bg-[#101820] py-24 text-[#F4F1EB] sm:py-28"
     >
-      {/* Subtle geometric orbital arcs echoing the Avorine symbol */}
+      {/* Subtle geometric orbital arcs echoing the Azurpath Digital symbol */}
       <svg
         viewBox="0 0 1200 360"
         fill="none"

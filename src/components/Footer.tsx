@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone } from 'lucide-react';
+import { Mail, Phone } from 'lucide-react';
 import {
   CONTACT_PHONE_DISPLAY,
   CONTACT_PHONE_HREF,
@@ -15,7 +15,7 @@ export const Footer: React.FC = () => {
           <div>
             <a
               href="#home"
-              aria-label="Avorine home"
+              aria-label="Azurpath Digital home"
               className="inline-block rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#AAB9C1]"
             >
               <AivoraLogo variant="footer" />
@@ -44,7 +44,7 @@ export const Footer: React.FC = () => {
                 className="inline-flex items-center gap-2 text-sm font-semibold tabular-nums text-[#F4F1EB] whitespace-nowrap aivora-transition hover:text-[#AAB9C1] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#AAB9C1]"
               >
                 <Phone className="h-4 w-4 text-[#AAB9C1]" aria-hidden="true" />
-                {CONTACT_PHONE_DISPLAY}
+                {CONTACT_PHONE_DISPLAY}</a><a href="mailto:andrea@azurpathdigital.com" className="mt-3 flex items-center gap-2 text-sm font-semibold text-[#F4F1EB] whitespace-nowrap"><Mail className="h-4 w-4 text-[#AAB9C1]" aria-hidden="true" />andrea@azurpathdigital.com
               </a>
             </div>
           </div>
@@ -52,7 +52,7 @@ export const Footer: React.FC = () => {
 
         <div className="mt-12 border-t border-[#526777]/30 pt-6">
           <p className="text-xs text-[#AAB9C1]/85">
-            © {new Date().getFullYear()} Avorine. All rights reserved.
+            © {new Date().getFullYear()} Azurpath Digital. All rights reserved.
           </p>
         </div>
       </div>

@@ -14,7 +14,7 @@ export const WhyAivoraSection: React.FC = () => {
           <div className="flex flex-col justify-between gap-10 lg:col-span-5">
             <div>
               <p className="text-xs font-semibold tracking-[0.08em] text-[#526777]">
-                Why Avorine
+                Why Azurpath Digital
               </p>
               <h2
                 id="why-avorine-heading"

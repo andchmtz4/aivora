@@ -41,7 +41,7 @@ export const AboutSection: React.FC = () => {
 
           <div className="flex flex-col gap-6 lg:col-span-7">
             <p className="text-lg leading-[1.7] text-[#101820] sm:text-[1.15rem]">
-              Avorine builds intelligent AI agents for plumbing companies that value speed,
+              Azurpath Digital builds intelligent AI agents for plumbing companies that value speed,
               precision, and composure. Urgent customer inquiries are answered promptly and
               captured clearly, so potential jobs are never missed while your team is on a job.
             </p>
