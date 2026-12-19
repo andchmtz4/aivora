@@ -14,11 +14,14 @@ export const AivoraLogo: React.FC<AivoraLogoProps> = ({
     ? '/assets/avorine-logo-footer.png'
     : '/assets/avorine-logo-nav.png';
   const sizeClasses = isFooter
-    ? 'h-16 w-[105px] sm:h-[68px] sm:w-[112px]'
-    : 'h-12 w-[79px] sm:h-14 sm:w-[92px]';
+    ? 'h-16 w-[132px] sm:h-[68px] sm:w-[140px]'
+    : 'h-12 w-[104px] sm:h-14 sm:w-[118px]';
+  const emblemClasses = isFooter
+    ? 'w-[105px] sm:w-[112px]'
+    : 'w-[79px] sm:w-[92px]';
   const wordmarkClasses = isFooter
-    ? 'text-[11px] text-[#F4F1EB]'
-    : 'text-[8px] text-[#0B1F3A] sm:text-[10px]';
+    ? 'text-[14px] text-[#F4F1EB]'
+    : 'text-[11px] text-[#0B1F3A] sm:text-[13px]';
 
   return (
     <span
@@ -26,7 +29,10 @@ export const AivoraLogo: React.FC<AivoraLogoProps> = ({
       aria-label="Azurpath Digital"
       className={`block shrink-0 select-none ${sizeClasses} ${className}`}
     >
-      <span className="block h-[70%] w-full overflow-hidden" aria-hidden="true">
+      <span
+        className={`mx-auto block h-[70%] overflow-hidden ${emblemClasses}`}
+        aria-hidden="true"
+      >
         <img
           src={src}
           alt=""
@@ -38,9 +44,9 @@ export const AivoraLogo: React.FC<AivoraLogoProps> = ({
       </span>
       <span
         aria-hidden="true"
-        className={`flex h-[30%] items-start justify-center whitespace-nowrap pt-[2px] text-center font-light lowercase leading-none tracking-[0.06em] ${wordmarkClasses}`}
+        className={`flex h-[30%] items-start justify-center whitespace-nowrap pt-[1px] text-center font-normal leading-none tracking-[0.02em] ${wordmarkClasses}`}
       >
-        azurpath digital
+        Azurpath Digital
       </span>
     </span>
   );
